@@ -1,0 +1,24 @@
+=========================================
+NETWORK HEALTH CHECK REPORT
+=========================================
+
+SERVER INFORMATION
+Hostname: Inioluwa
+Current User: inibind
+Date/Time: Wed Jun 24 04:11:30 WAT 2026
+
+NETWORK INFORMATION
+IP Address: 172.24.72.96 
+Default Gateway: 172.24.64.1
+DNS Server: 10.255.255.254
+
+CONNECTIVITY TESTS
+Internet Connectivity: UP
+DNS Resolution: Failed
+
+WEBSITE AVAILABILITY
+google.com : UP
+github.com : UP
+amazon.com : UP
+
+Report Generated Successfully
